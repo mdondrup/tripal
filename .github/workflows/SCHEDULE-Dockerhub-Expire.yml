@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
   # Run at 5am every morning, 1 hour after images are built.
   schedule:
-    - cron: '0 5 * * *'
+   # - cron: '0 5 * * *'
 
 permissions: 'read-all'
 
