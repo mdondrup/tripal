@@ -8,7 +8,7 @@ on:
   # This ensures we pick up any new changes in Drupal.
   schedule:
     # Run at 2am every night.
-    - cron: '0 2 * * *'
+   # - cron: '0 2 * * *'
 
 permissions: read-all
 
